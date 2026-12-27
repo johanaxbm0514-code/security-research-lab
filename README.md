@@ -7,7 +7,7 @@ A structured AI-assisted security research environment. This project provides a 
 ```bash
 # 1. Clone the repo
 git clone <your-repo-url> security-research-lab
-cd security-research-lab
+cd security-research-lab 
 
 # 2. Open in Cursor
 cursor .
